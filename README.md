@@ -4,7 +4,7 @@
 
 A WebSocket that survives bad networks. One small file, no dependencies.
 
-I wrote it for [Cardigarch](https://github.com/Aditya130805/cardigarch), a multiplayer card game where people play on phones that lock, switch networks and lose signal.
+I wrote it for [Cardigarch](https://github.com/Aditya130805/how-cardigarch-works), a multiplayer card game where people play on phones that lock, switch networks and lose signal.
 
 ## What it handles
 
